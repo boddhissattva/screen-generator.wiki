@@ -1,9 +1,9 @@
 ### screen-generator v0.4
-* Add an option -m to move the cursor to a certain window number
-* Display window number in the manual
-* Publish for Ubuntu and Debian installation
+* Add an option -m to move the cursor to a certain window number and automatically move the cursor to the first shell
+* Display window numbers in the manual
+* Create PPA package
 * create examples of generated screens for network and system monitoring
-
+* Implement a syntax to define most complex window configurations (e.g 1+2x2)
 
 ### screen-generator v0.3
 
