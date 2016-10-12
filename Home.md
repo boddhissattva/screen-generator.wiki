@@ -1,3 +1,9 @@
+### screen-generator v0.5
+
+* interactive if no arguments: the user enters commands, line by lines by pressing enter to end with CTRL+D
+* scg as shortcut to screen-generator
+
+
 ### screen-generator v0.4
 * Add an option -m to move the cursor to a certain window number and automatically move the cursor to the first shell
 * Display window numbers in the manual
